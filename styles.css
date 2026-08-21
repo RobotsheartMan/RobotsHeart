@@ -88,7 +88,10 @@ a{ color:inherit; }
   text-transform:uppercase; letter-spacing:.02em;
   font-size:.9rem; text-decoration:none; white-space:nowrap;
 }
+.brand-name{ color:#000000; }
+.brand-studio{ color:#fe019a; }
 .topnav{ display:flex; gap:22px; align-items:center; }
+.topnav a[href^="mailto:"]{ color:#fe019a; }
 .topnav a{ text-decoration:none; color:var(--ink-2); transition:color .18s ease; }
 .topnav a:hover, .topnav a:focus-visible{ color:var(--anno); }
 .topnav a.here{ color:var(--ink); }
@@ -105,10 +108,22 @@ a{ color:inherit; }
   font-variation-settings:"wdth" 80, "wght" 500;
   color:var(--ink-2);
 }
+.hero-tagline{
+  margin:26px 0 0; max-width:20ch;
+  font-family:var(--sans);
+  font-variation-settings:"wdth" 112, "wght" 800;
+  font-size:clamp(1.875rem,6.15vw,4.65rem);
+  line-height:1.02; letter-spacing:-.012em;
+  color:#fe019a;
+}
 .hero-lede{
   margin:34px 0 0; max-width:56ch;
   font-size:clamp(1.02rem,1.5vw,1.2rem); color:var(--ink-2);
 }
+.about-bio p{ max-width:60ch; }
+.contact-line{ font-family:var(--sans); font-variation-settings:"wdth" 100,"wght" 600; }
+.contact-line a{ color:#fe019a; text-decoration:none; border-bottom:1.5px solid #fe019a; }
+.contact-line a:hover{ color:var(--ink); border-bottom-color:var(--ink); }
 
 .titleblock{
   margin-top:clamp(40px,6vw,72px);
@@ -346,7 +361,7 @@ a{ color:inherit; }
   display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;
   color:var(--ink-2);
 }
-.foot a{ color:var(--anno); text-decoration:none; border-bottom:1px solid currentColor; }
+.foot a{ color:#fe019a; text-decoration:none; border-bottom:1px solid currentColor; }
 
 /* next/prev project link at the end of a case study */
 .nextcase{
